@@ -1,6 +1,5 @@
 */15 * * * * bash /home/yabx/scripts/CheckStats.sh >>/home/yabx/scripts/cron.log &
 
-
 #*/1 * * * * bash /home/yabx/scripts/CheckAppStatus.sh lms lms-module >>/home/yabx/scripts/cron.log &
 
 #*/1 * * * * bash /yabx-storage/scripts/CheckAppStatus.sh puma puma >>/yabx-storage/scripts/cron.log &

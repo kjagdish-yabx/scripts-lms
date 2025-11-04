@@ -4,13 +4,13 @@ import smtplib
 import sys
 import datetime
 
-SMTP_HOST = "smtp.gmail.com"
+SMTP_HOST = "xx"
 SMTP_STARTTLS = False
 SMTP_SSL = False
-SMTP_USER = "aletrs@yabx.co"
-SMTP_PORT = 587
-SMTP_PASSWORD = "mfrm bvkh ukfp qthl"
-SMTP_MAIL_FROM = "alerts@yabx.co"
+SMTP_USER = "xx"
+SMTP_PORT = xx
+SMTP_PASSWORD = "xx"
+SMTP_MAIL_FROM = "xx"
 
 sender = SMTP_MAIL_FROM
 receivers = ['support@yabx.co','dev-ops-int@yabx.co']
