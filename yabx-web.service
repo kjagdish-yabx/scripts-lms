@@ -1,0 +1,18 @@
+[Unit]
+Description=yabx_web
+Requires=network.target
+Wants=network-online.target
+After=network.target network-online.target
+
+[Service]
+Type=simple
+User=yabx
+WorkingDirectory=/home/yabx/lms
+ExecStart=/bin/bash -i -lc 'bundle exec puma -e production -C config/puma.rb config.ru >>/home/yabx/lms/log/production.log 2>>/home/yabx/lms/log/production_error.log'
+TimeoutSec=90
+RestartSec=90s
+Restart=always
+EnvironmentFile=/home/yabx/service_environment_variables
+
+[Install]
+WantedBy=multi-user.target

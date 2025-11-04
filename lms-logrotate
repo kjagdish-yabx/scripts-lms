@@ -1,0 +1,13 @@
+/yabx-storage/home/yabx/lms/log/*.log {
+       su yabx yabx
+       daily
+       create 0640 yabx yabx
+       copytruncate
+       rotate 30
+       missingok
+       delaycompress
+       compress
+       notifempty
+       dateext
+       dateformat -%Y%m%d-%s
+}

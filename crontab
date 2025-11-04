@@ -1,0 +1,14 @@
+*/15 * * * * bash /home/yabx/scripts/CheckStats.sh >>/home/yabx/scripts/cron.log &
+
+
+#*/1 * * * * bash /home/yabx/scripts/CheckAppStatus.sh lms lms-module >>/home/yabx/scripts/cron.log &
+
+#*/1 * * * * bash /yabx-storage/scripts/CheckAppStatus.sh puma puma >>/yabx-storage/scripts/cron.log &
+
+#*/1 * * * * bash /yabx-storage/scripts/CheckAppStatus.sh sidekiq sidekiq >> /yabx-storage/scripts/cron.log &
+
+#*/15 * * * * bash /home/yabx/scripts/CheckPGReplication.sh
+
+#0 */6 * * * bash /home/yabx/smsc/CheckSmppErrorCount.sh Airtel_ZedFin_SMSC_NEW >>/home/yabx/scripts/cron.log &
+
+#0 20 * * * /home/yabx/scripts/reports/loanbasic_details_report.sh 1>/home/yabx/scripts/log.txt 2>>/home/yabx/scripts/log.txt &
