@@ -2,8 +2,8 @@
 # MongoDB host and port
 MONGO_HOST="127.0.0.1"
 MONGO_PORT="27077"
-MONGO_USER="yabx-zedfin-mongo"
-MONGO_PASSWD="kVu0mX7KP7pO0aBn"
+MONGO_USER="Username"
+MONGO_PASSWD="passwd"
  
 # Path to the email Python script
 EMAIL_SCRIPT="/home/yabx/scripts/send_email.py"
